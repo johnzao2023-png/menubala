@@ -1,0 +1,13 @@
+﻿  imgui_impl_dx11.cpp
+C:\Users\Jonathan\Downloads\imgui-master\imgui-master\backends\imgui_impl_dx11.cpp(46,10): error C1083: Não é possível abrir arquivo incluir: 'imgui.h': No such file or directory
+  imgui_impl_win32.cpp
+C:\Users\Jonathan\Downloads\imgui-master\imgui-master\backends\imgui_impl_win32.cpp(86,10): error C1083: Não é possível abrir arquivo incluir: 'imgui.h': No such file or directory
+  imgui.cpp
+  imgui_demo.cpp
+  imgui_draw.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  main.cpp
+C:\Users\Jonathan\Desktop\vipercode\ViperCode\ViperCode\main.cpp(4,10): error C1083: Não é possível abrir arquivo incluir: 'imgui.h': No such file or directory
+  menu.cpp
+C:\Users\Jonathan\Desktop\vipercode\ViperCode\ViperCode\menu.cpp(1,10): error C1083: Não é possível abrir arquivo incluir: 'imgui.h': No such file or directory
